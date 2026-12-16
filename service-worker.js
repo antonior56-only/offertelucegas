@@ -1,4 +1,4 @@
-const CACHE='energia-chiara-v42';
+const CACHE='energia-chiara-v43';
 const CORE=['./','./index.html','./manifest.webmanifest','./icon.svg','./icon-192.png','./icon-512.png','./vendors.js','./tariffs.js','./places.js'];
 const OPTIONAL=['./manuale-energia-chiara.pdf'];
 self.addEventListener('install',event=>event.waitUntil((async()=>{
