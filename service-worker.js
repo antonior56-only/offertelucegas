@@ -1,4 +1,4 @@
-const CACHE='energia-chiara-v36';
+const CACHE='energia-chiara-v37';
 const CORE=['./','./index.html','./manifest.webmanifest','./icon.svg','./icon-192.png','./icon-512.png','./vendors.js','./tariffs.js','./places.js'];
 const OPTIONAL=['./manuale-energia-chiara.pdf'];
 self.addEventListener('install',event=>event.waitUntil((async()=>{
@@ -18,7 +18,7 @@ self.addEventListener('fetch',event=>{
     }).catch(()=>caches.match(request).then(response=>response||caches.match('./index.html'))));
     return;
   }
-  const dataScript=/\/(tariffs|vendors)\.js$/.test(url.pathname);
+  const dataScript=/\/(tariffs|vendors|arera_data)\.(js|json)$/.test(url.pathname);
   if(dataScript){
     event.respondWith(fetch(request).then(response=>{
       if(response.ok)caches.open(CACHE).then(cache=>cache.put(request,response.clone()));
