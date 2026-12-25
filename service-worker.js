@@ -1,4 +1,4 @@
-const CACHE='energia-chiara-v48';
+const CACHE='energia-chiara-v49';
 const CORE=['./','./index.html','./manifest.webmanifest','./icon.svg','./icon-192.png','./icon-512.png','./vendors.js','./tariffs.js','./places.js','./arera_data.js','./arera_data.json'];
 const OPTIONAL=['./manuale-energia-chiara.pdf'];
 
